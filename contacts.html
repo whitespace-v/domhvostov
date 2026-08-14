@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Контакты — Дом Хвостов</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ШАПКА САЙТА -->
+  <header class="header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">Дом<span class="logo-accent">Хвостов</span></a>
+      <nav class="nav">
+        <a href="index.html" class="nav-link">Главная</a>
+        <a href="catalog.html" class="nav-link">Каталог</a>
+        <a href="care.html" class="nav-link">Уход</a>
+        <a href="contacts.html" class="nav-link nav-link-active">Контакты</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ЗАГОЛОВОК СТРАНИЦЫ -->
+  <section class="page-head">
+    <div class="container">
+      <h1 class="page-title">Контакты</h1>
+      <p class="page-text">Приезжайте знакомиться со щенками — предупредите о визите за день.</p>
+    </div>
+  </section>
+
+  <!-- КОНТАКТЫ + ФОРМА -->
+  <section class="section">
+    <div class="container contacts">
+
+      <div class="contacts-info">
+        <div class="info-block">
+          <p class="info-label">Телефон</p>
+          <p class="info-value">+7 900 000-00-00</p>
+        </div>
+
+        <div class="info-block">
+          <p class="info-label">Почта</p>
+          <p class="info-value">hello@domhvostov.ru</p>
+        </div>
+
+        <div class="info-block">
+          <p class="info-label">Адрес</p>
+          <p class="info-value">Владивосток, ул. Светланская, 42</p>
+        </div>
+
+        <div class="info-block">
+          <p class="info-label">Часы работы</p>
+          <p class="info-value">Ежедневно с 10:00 до 19:00</p>
+        </div>
+      </div>
+
+      <div class="form">
+        <h2 class="form-title">Оставьте заявку</h2>
+        <p class="form-text">Перезвоним в течение дня и расскажем о свободных щенках.</p>
+
+        <label class="label" for="name">Ваше имя</label>
+        <input class="input" type="text" id="name" placeholder="Никита">
+
+        <label class="label" for="phone">Телефон</label>
+        <input class="input" type="tel" id="phone" placeholder="+7 900 000-00-00">
+
+        <label class="label" for="message">Комментарий</label>
+        <textarea class="input textarea" id="message" placeholder="Интересует корги"></textarea>
+
+        <button class="button" type="button">Отправить заявку</button>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ПОДВАЛ -->
+  <footer class="footer">
+    <div class="container">
+      <p class="footer-title">Дом Хвостов</p>
+      <p class="footer-text">Владивосток, ул. Светланская, 42 · +7 900 000-00-00</p>
+      <p class="footer-small">Учебный проект. Все данные вымышленные.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
